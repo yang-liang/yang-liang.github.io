@@ -17,6 +17,9 @@ params:
   description: "Yang Liang's personal website"
   author: Yang Liang
   googleAnalyticsID: "G-CRZW4ME2DD"
+  statcounter:
+    project: 13379270
+    security: "365152b4"
   DateFormat: "July 2025"
   defaultTheme: light
   hideFooter: false
@@ -56,18 +59,19 @@ params:
       year: 2025
       url: "https://www.nber.org/papers/w33890"
     
-    - title: "Are E-Cigarette Taxes Losing their Bite?"
-      authors: "w. Dhaval M. Dave, Tessie Krishna, and Joseph J. Sabia"
-      year: 2025
-      url: "https://www.nber.org/papers/w34544"
-      code: "https://github.com/yang-liang/ecigtax_DKLS"
-
     - title: "Who Survived the U.S.-China Trade War? Evidence from Chinese Exporters"
       authors: "w. Laura Connolly, Jiajun Lu, and Shuo Zhang"
       year: 2026
       url: "https://drive.google.com/file/d/1OVYbCTZRoTj3Nyz3zW9U9V8T15vTHsos/view"
 
   acceptedPublications:
+    - title: "Are E-Cigarette Taxes Losing Their Bite?"
+      authors: "w. Dhaval M. Dave, Tessie Krishna, and Joseph J. Sabia"
+      journal: "Journal of Health Economics, forthcoming"
+      year: 2026
+      url: "https://doi.org/10.1016/j.jhealeco.2026.103202"
+      code: "https://github.com/yang-liang/ecigtax_DKLS"
+
     - title: "Follow Thy Neighbor: The Role of First Exporters"
       authors: "w. Hao T. Fe and Mary E. Lovely"
       journal: "Journal of Urban Economics"

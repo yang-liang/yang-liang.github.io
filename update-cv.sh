@@ -1,5 +1,5 @@
 #!/bin/bash
-# update-cv.sh — copy the latest compiled CV from academic_dossier into the site.
+# update-cv.sh: copy the latest compiled CV from academic_dossier into the site.
 # Afterwards: commit and push as usual.
 set -e
 cd "$(dirname "$0")"

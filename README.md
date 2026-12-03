@@ -7,19 +7,19 @@ Pushing to `main` triggers GitHub Actions (`.github/workflows/hugo.yml`), which 
 
 1. **Papers / links**: edit `config.yml` (`workingPapers`, `acceptedPublications`, `bookChaptersPolicyWork`, `socialIcons`).
    Each paper can have an optional `mediaCoverage` list of `{ name, url }`.
-2. **CV**: recompile `cv_liang_sdsu.tex` in `always_jm/CV`, then run `./update-cv.sh` (expects `always_jm` cloned next to this repo).
+2. **CV**: build the CV in the private `academic_dossier` repo, then run `./update-cv.sh` (expects `academic_dossier` cloned next to this repo).
 3. **Preview** (optional): `hugo server`, then open http://localhost:1313
 4. **Publish**: commit and push. Check progress in the repo's **Actions** tab.
 
-New computer: clone this repo, `brew install hugo`, and you're set.
+New computer: clone this repo and install Hugo (`brew install hugo`).
 
 ## Where things are
 
 | What | File |
 |---|---|
 | All page content | `config.yml` |
-| Page layout | `layouts/partials/index_profile.html` |
-| Styling | `assets/css/common/profile-mode.css` |
+| Page layout | `layouts/index.html`, `layouts/partials/paper-list.html` |
+| Styling | `assets/css/site.css` |
 | Photo, favicons, CV | `static/` |
 | Header / footer / analytics / math | `layouts/partials/` |
 

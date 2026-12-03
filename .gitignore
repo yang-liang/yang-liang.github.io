@@ -9,7 +9,3 @@
 public/
 resources/_gen/
 .hugo_build.lock
-
-# Claude Code personal files (keep private)
-CLAUDE.local.md
-.claude/settings.local.json
